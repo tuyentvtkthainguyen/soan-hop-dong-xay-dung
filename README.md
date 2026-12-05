@@ -4,17 +4,24 @@
 
 Phần mềm soạn hợp đồng xây dựng, hồ sơ đấu thầu và tiến độ thi công theo pháp luật hiện hành (Luật Xây dựng, Luật Đấu thầu, NĐ 210/2026, mẫu hợp đồng QĐ 1040/QĐ-BXD). Chạy trên máy, không cần mạng, không thu thập dữ liệu người dùng.
 
-## Tải về (phiên bản 1.7.3)
+## Tải về — bản mới nhất 1.7.4
+
+Link dưới đây luôn trỏ tới bản mới nhất, không đổi khi có phiên bản mới.
 
 | Tệp | Dung lượng | Link tải |
 |---|---|---|
-| Gói cài đặt (.zip, gồm tệp cài, hướng dẫn) — **nên dùng** | 17 MB | [SoanHopDongXayDung-1.7.3.zip](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-1.7.3.zip) |
-| Tệp cài đặt (.exe) | 26 MB | [SoanHopDongXayDung-Setup-1.7.3.exe](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-Setup-1.7.3.exe) |
+| Gói cài đặt (.zip, gồm tệp cài, hướng dẫn) — **nên dùng** | 17 MB | [SoanHopDongXayDung.zip](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung.zip) |
+| Tệp cài đặt (.exe) | 26 MB | [SoanHopDongXayDung-Setup.exe](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-Setup.exe) |
 | Hướng dẫn sử dụng | 19 KB | [huong-dan-su-dung.html](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/huong-dan-su-dung.html) |
+
+Bản cũ 1.7.3 vẫn giữ để tham khảo: [zip](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-1.7.3.zip), [exe](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-Setup-1.7.3.exe).
+
+### Có gì mới ở 1.7.4
+- Lấy dữ liệu báo giá từ nhiều trang tính (sheet) của file dự toán cùng lúc; mỗi trang thành một hạng mục.
 
 ## Cài đặt
 
-1. Tải gói .zip, giải nén, bấm đúp **SoanHopDongXayDung-Setup-1.7.3.exe**, chọn **Yes**.
+1. Tải gói .zip, giải nén, bấm đúp **SoanHopDongXayDung-Setup-1.7.4.exe**, chọn **Yes**.
 2. Nếu Windows hiện *"Windows protected your PC"*: bấm **More info** → **Run anyway**. Cảnh báo xuất hiện vì phần mềm chưa có chữ ký số.
 3. Không cần quyền quản trị. Cài hàng loạt không hỏi: chạy tệp cài với tham số `/S`.
 
@@ -28,10 +35,10 @@ Yêu cầu: Windows 10/11, có Microsoft Edge (có sẵn) hoặc Google Chrome.
 - Biên bản thương thảo, tạm ứng nhiều lần, bảo lãnh, Mẫu 03.a, nghiệm thu, bàn giao, thanh lý.
 - Bảng tiến độ thi công có nhắc việc; thư viện văn bản pháp luật có cảnh báo hiệu lực.
 
-## Kiểm tra tệp tải về (SHA-256)
+## Kiểm tra tệp tải về (SHA-256, bản 1.7.4)
 
-- SoanHopDongXayDung-Setup-1.7.3.exe: `6d6e2540d6840417e12b558fcc9cc49d8d295ebbdaaa9e88a8cfd020e65c517a`
-- SoanHopDongXayDung-1.7.3.zip: `41bb44c3bcab2759adff8361dca7b6bcc95823a09cf852f8357ca4aa0cd2cdf6`
+- SoanHopDongXayDung-Setup.exe: `2167ba35d47b1c6f9982f15361c0c5bf2f22630f3a88c8b7db3ca33d295a3b59`
+- SoanHopDongXayDung.zip: `c43568bf353af6dc938447de21900a1e00adfd50412584f68f4035c4e0554e41`
 
 ## Bản quyền thành phần
 
