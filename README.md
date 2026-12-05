@@ -17,6 +17,10 @@ Link dưới đây luôn trỏ tới bản mới nhất, không đổi khi có p
 Bản cũ 1.7.3 vẫn giữ để tham khảo: [zip](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-1.7.3.zip), [exe](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-Setup-1.7.3.exe).
 
 ### Có gì mới ở 1.7.5
+- Chọn số lần thanh toán hợp đồng: theo giai đoạn thi công, chia đều, hoặc hằng tháng theo khối lượng hoàn thành; tự giữ lại đợt cuối sau bảo hành/quyết toán.
+- Bộ cài tạo được lối tắt trên Desktop và Start Menu (bản trước bị lỗi khi tên có dấu tiếng Việt).
+
+### Bản 1.7.4
 - Lấy dữ liệu báo giá từ nhiều trang tính (sheet) của file dự toán cùng lúc; mỗi trang thành một hạng mục.
 
 ## Cài đặt
