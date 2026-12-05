@@ -4,7 +4,7 @@
 
 Phần mềm soạn hợp đồng xây dựng, hồ sơ đấu thầu và tiến độ thi công theo pháp luật hiện hành (Luật Xây dựng, Luật Đấu thầu, NĐ 210/2026, mẫu hợp đồng QĐ 1040/QĐ-BXD). Chạy trên máy, không cần mạng, không thu thập dữ liệu người dùng.
 
-## Tải về — bản mới nhất 1.7.4
+## Tải về — bản mới nhất 1.7.5
 
 Link dưới đây luôn trỏ tới bản mới nhất, không đổi khi có phiên bản mới.
 
@@ -16,12 +16,12 @@ Link dưới đây luôn trỏ tới bản mới nhất, không đổi khi có p
 
 Bản cũ 1.7.3 vẫn giữ để tham khảo: [zip](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-1.7.3.zip), [exe](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-Setup-1.7.3.exe).
 
-### Có gì mới ở 1.7.4
+### Có gì mới ở 1.7.5
 - Lấy dữ liệu báo giá từ nhiều trang tính (sheet) của file dự toán cùng lúc; mỗi trang thành một hạng mục.
 
 ## Cài đặt
 
-1. Tải gói .zip, giải nén, bấm đúp **SoanHopDongXayDung-Setup-1.7.4.exe**, chọn **Yes**.
+1. Tải gói .zip, giải nén, bấm đúp **SoanHopDongXayDung-Setup-1.7.5.exe**, chọn **Yes**.
 2. Nếu Windows hiện *"Windows protected your PC"*: bấm **More info** → **Run anyway**. Cảnh báo xuất hiện vì phần mềm chưa có chữ ký số.
 3. Không cần quyền quản trị. Cài hàng loạt không hỏi: chạy tệp cài với tham số `/S`.
 
@@ -35,7 +35,7 @@ Yêu cầu: Windows 10/11, có Microsoft Edge (có sẵn) hoặc Google Chrome.
 - Biên bản thương thảo, tạm ứng nhiều lần, bảo lãnh, Mẫu 03.a, nghiệm thu, bàn giao, thanh lý.
 - Bảng tiến độ thi công có nhắc việc; thư viện văn bản pháp luật có cảnh báo hiệu lực.
 
-## Kiểm tra tệp tải về (SHA-256, bản 1.7.4)
+## Kiểm tra tệp tải về (SHA-256, bản 1.7.5)
 
 - SoanHopDongXayDung-Setup.exe: `2167ba35d47b1c6f9982f15361c0c5bf2f22630f3a88c8b7db3ca33d295a3b59`
 - SoanHopDongXayDung.zip: `c43568bf353af6dc938447de21900a1e00adfd50412584f68f4035c4e0554e41`
