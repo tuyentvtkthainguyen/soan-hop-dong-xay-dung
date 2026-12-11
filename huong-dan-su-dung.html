@@ -37,10 +37,10 @@ a{color:var(--ink)}
 </ol></nav>
 
 <h2 id="caidat">1. Cài đặt trên một hoặc nhiều máy</h2>
-<p>Toàn bộ phần mềm nằm trong một tệp <code>SoanHopDongXayDung-Setup-1.7.5.exe</code>: chương trình, logo, thư viện văn bản pháp luật và hướng dẫn này. Cài không cần quyền quản trị; mỗi tài khoản Windows có dữ liệu riêng. Phần mềm không thu thập hay gửi dữ liệu của người dùng đi đâu.</p>
+<p>Toàn bộ phần mềm nằm trong một tệp <code>SoanHopDongXayDung-Setup-1.7.6.exe</code>: chương trình, logo, thư viện văn bản pháp luật và hướng dẫn này. Cài không cần quyền quản trị; mỗi tài khoản Windows có dữ liệu riêng. Phần mềm không thu thập hay gửi dữ liệu của người dùng đi đâu.</p>
 <table><tr><th>Cách cài</th><th>Thao tác</th></tr>
 <tr><td>Một máy</td><td>Bấm đúp tệp cài đặt, chọn <b>Yes</b>.</td></tr>
-<tr><td>Nhiều máy, không hỏi</td><td>Chép tệp cài đặt sang từng máy rồi chạy trong Command Prompt:<pre>SoanHopDongXayDung-Setup-1.7.5.exe /S</pre></td></tr>
+<tr><td>Nhiều máy, không hỏi</td><td>Chép tệp cài đặt sang từng máy rồi chạy trong Command Prompt:<pre>SoanHopDongXayDung-Setup-1.7.6.exe /S</pre></td></tr>
 <tr><td>Không bật nhắc việc tự động</td><td>Thêm <code>/KHONGNHAC</code>, ví dụ <code>... /S /KHONGNHAC</code>.</td></tr>
 <tr><td>Nâng cấp</td><td>Chạy bản mới đè lên bản cũ. Hồ sơ đã lưu giữ nguyên.</td></tr></table>
 <p class="note">Windows SmartScreen có thể cảnh báo vì tệp chưa có chữ ký số: bấm <b>More info</b> → <b>Run anyway</b>.</p>
@@ -53,7 +53,12 @@ a{color:var(--ink)}
 <li>Bấm <b>Lưu hồ sơ</b>.</li>
 </ol>
 
-<h2 id="solantt">Mới ở bản 1.7.5: chọn số lần thanh toán</h2>
+<h2 id="nganhang">Mới ở bản 1.7.6: chọn ngân hàng, đổi Bên A ↔ Bên B</h2>
+<ul><li>Tab <b>Bên A</b> / <b>Bên B</b>: ô <b>Chọn ngân hàng</b> có sẵn danh sách 49 ngân hàng đang hoạt động tại Việt Nam (tên mới: MBV, VCBNeo, Vikki Bank, GPBank, LPBank…). Bấm ▾ hoặc gõ vài chữ (VD: “vietin”, “bidv”) để lọc.</li>
+<li>Ô <b>Chi nhánh / phòng giao dịch</b>: gợi ý chi nhánh theo 34 tỉnh, thành phố mới và tên tỉnh cũ; chi nhánh anh đã gõ sẽ được nhớ để chọn lại lần sau.</li>
+<li>Chọn xong, ô <b>Tại ngân hàng</b> tự điền dạng “Ngân hàng TMCP Công thương Việt Nam (VietinBank) – Chi nhánh Thái Nguyên”; vẫn sửa tay được.</li>
+<li>Nút <b>⇄ Đổi thông tin Bên A ↔ Bên B</b> (ở cả hai tab): hoán đổi tên, địa chỉ, MST/CCCD, điện thoại, đại diện, chức vụ, ủy quyền, tài khoản, ngân hàng, email và ô cá nhân/hộ gia đình. Chứng chỉ năng lực, nhân sự chủ chốt của nhà thầu giữ nguyên ở Bên B.</li></ul>
+<h2 id="solantt">Bản 1.7.5: chọn số lần thanh toán</h2>
 <ul><li>Tab <b>Hợp đồng</b> → mục <b>Các đợt thanh toán</b>: nhập <b>Số lần thanh toán</b> (không tính tạm ứng), chọn cách chia rồi bấm <b>Tạo các đợt thanh toán</b>.</li>
 <li><b>Theo giai đoạn thi công</b>: mỗi lần gắn với một mốc (xong móng, xong thân, xong mái, hoàn thiện, bàn giao…); đợt bàn giao lớn hơn các đợt trước.</li>
 <li><b>Chia đều các lần</b>: tỷ lệ bằng nhau, đợt cuối nhận phần lẻ để tổng đúng 100%.</li>
