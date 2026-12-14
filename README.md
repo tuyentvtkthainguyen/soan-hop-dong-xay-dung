@@ -16,7 +16,11 @@ Link dưới đây luôn trỏ tới bản mới nhất, không đổi khi có p
 
 Bản cũ 1.7.3 vẫn giữ để tham khảo: [zip](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-1.7.3.zip), [exe](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-Setup-1.7.3.exe).
 
-### Có gì mới ở 1.7.6
+### Có gì mới ở 1.7.7
+- Căn cứ pháp lý ghi rõ cơ quan ban hành và nội dung (quy định về…, về việc…); nhắc khi căn cứ tự nhập còn thiếu nội dung.
+- Bảo đảm thực hiện hợp đồng chỉ áp dụng khi đấu thầu, chào hàng cạnh tranh, mua sắm trực tiếp; chỉ định thầu không ghi số tiền bảo đảm.
+
+### Bản 1.7.6
 - Chọn ngân hàng từ danh sách tích hợp sẵn (49 ngân hàng, tên mới sau tái cơ cấu) và chọn chi nhánh theo 34 tỉnh, thành phố; tự điền ô “Tại ngân hàng”.
 - Nút đổi thông tin Bên A ↔ Bên B.
 
@@ -29,7 +33,7 @@ Bản cũ 1.7.3 vẫn giữ để tham khảo: [zip](https://github.com/tuyentvt
 
 ## Cài đặt
 
-1. Tải gói .zip, giải nén, bấm đúp **SoanHopDongXayDung-Setup-1.7.6.exe**, chọn **Yes**.
+1. Tải gói .zip, giải nén, bấm đúp **SoanHopDongXayDung-Setup-1.7.7.exe**, chọn **Yes**.
 2. Nếu Windows hiện *"Windows protected your PC"*: bấm **More info** → **Run anyway**. Cảnh báo xuất hiện vì phần mềm chưa có chữ ký số.
 3. Không cần quyền quản trị. Cài hàng loạt không hỏi: chạy tệp cài với tham số `/S`.
 

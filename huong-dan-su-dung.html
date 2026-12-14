@@ -37,10 +37,10 @@ a{color:var(--ink)}
 </ol></nav>
 
 <h2 id="caidat">1. Cài đặt trên một hoặc nhiều máy</h2>
-<p>Toàn bộ phần mềm nằm trong một tệp <code>SoanHopDongXayDung-Setup-1.7.6.exe</code>: chương trình, logo, thư viện văn bản pháp luật và hướng dẫn này. Cài không cần quyền quản trị; mỗi tài khoản Windows có dữ liệu riêng. Phần mềm không thu thập hay gửi dữ liệu của người dùng đi đâu.</p>
+<p>Toàn bộ phần mềm nằm trong một tệp <code>SoanHopDongXayDung-Setup-1.7.7.exe</code>: chương trình, logo, thư viện văn bản pháp luật và hướng dẫn này. Cài không cần quyền quản trị; mỗi tài khoản Windows có dữ liệu riêng. Phần mềm không thu thập hay gửi dữ liệu của người dùng đi đâu.</p>
 <table><tr><th>Cách cài</th><th>Thao tác</th></tr>
 <tr><td>Một máy</td><td>Bấm đúp tệp cài đặt, chọn <b>Yes</b>.</td></tr>
-<tr><td>Nhiều máy, không hỏi</td><td>Chép tệp cài đặt sang từng máy rồi chạy trong Command Prompt:<pre>SoanHopDongXayDung-Setup-1.7.6.exe /S</pre></td></tr>
+<tr><td>Nhiều máy, không hỏi</td><td>Chép tệp cài đặt sang từng máy rồi chạy trong Command Prompt:<pre>SoanHopDongXayDung-Setup-1.7.7.exe /S</pre></td></tr>
 <tr><td>Không bật nhắc việc tự động</td><td>Thêm <code>/KHONGNHAC</code>, ví dụ <code>... /S /KHONGNHAC</code>.</td></tr>
 <tr><td>Nâng cấp</td><td>Chạy bản mới đè lên bản cũ. Hồ sơ đã lưu giữ nguyên.</td></tr></table>
 <p class="note">Windows SmartScreen có thể cảnh báo vì tệp chưa có chữ ký số: bấm <b>More info</b> → <b>Run anyway</b>.</p>
@@ -53,7 +53,13 @@ a{color:var(--ink)}
 <li>Bấm <b>Lưu hồ sơ</b>.</li>
 </ol>
 
-<h2 id="nganhang">Mới ở bản 1.7.6: chọn ngân hàng, đổi Bên A ↔ Bên B</h2>
+<h2 id="cancu">Mới ở bản 1.7.7: căn cứ ghi rõ nội dung; bảo đảm thực hiện hợp đồng theo hình thức lựa chọn nhà thầu</h2>
+<ul><li>Mỗi căn cứ ghi đủ số, ngày, cơ quan ban hành và nội dung, ví dụ: “Căn cứ Luật Xây dựng số 135/2025/QH15 ngày 10/12/2025 của Quốc hội quy định về hoạt động đầu tư xây dựng…”, “Căn cứ Quyết định số … của … về việc phê duyệt kết quả chỉ định thầu gói thầu …”.</li>
+<li>Văn bản dự án nạp vào mà không đọc được trích yếu sẽ tự ghi “về việc …” theo loại văn bản (phê duyệt dự án, phê duyệt thiết kế – dự toán, kế hoạch lựa chọn nhà thầu, kết quả chỉ định thầu…).</li>
+<li>Căn cứ tự gõ ở tab <b>Căn cứ</b> mà thiếu “về việc …”, “quy định …” sẽ được nhắc ở phần cảnh báo.</li>
+<li>Tab <b>Bảo lãnh</b> có ô <b>Áp dụng bảo đảm</b>. Mặc định “theo hình thức lựa chọn nhà thầu”: đấu thầu rộng rãi, hạn chế, chào hàng cạnh tranh, mua sắm trực tiếp thì yêu cầu bảo đảm 2%–10%; chỉ định thầu, tự thực hiện, thỏa thuận trực tiếp thì hợp đồng ghi “không yêu cầu bảo đảm thực hiện hợp đồng”, không ghi số tiền, và điều kiện tạm ứng, hiệu lực hợp đồng cũng bỏ câu “đã nộp bảo đảm thực hiện hợp đồng”.</li>
+<li>Có thể chọn “Có yêu cầu” hoặc “Không yêu cầu” để quyết định theo thỏa thuận hoặc hồ sơ mời thầu.</li></ul>
+<h2 id="nganhang">Bản 1.7.6: chọn ngân hàng, đổi Bên A ↔ Bên B</h2>
 <ul><li>Tab <b>Bên A</b> / <b>Bên B</b>: ô <b>Chọn ngân hàng</b> có sẵn danh sách 49 ngân hàng đang hoạt động tại Việt Nam (tên mới: MBV, VCBNeo, Vikki Bank, GPBank, LPBank…). Bấm ▾ hoặc gõ vài chữ (VD: “vietin”, “bidv”) để lọc.</li>
 <li>Ô <b>Chi nhánh / phòng giao dịch</b>: gợi ý chi nhánh theo 34 tỉnh, thành phố mới và tên tỉnh cũ; chi nhánh anh đã gõ sẽ được nhớ để chọn lại lần sau.</li>
 <li>Chọn xong, ô <b>Tại ngân hàng</b> tự điền dạng “Ngân hàng TMCP Công thương Việt Nam (VietinBank) – Chi nhánh Thái Nguyên”; vẫn sửa tay được.</li>
