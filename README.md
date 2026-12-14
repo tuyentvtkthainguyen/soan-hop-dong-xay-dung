@@ -16,7 +16,10 @@ Link dưới đây luôn trỏ tới bản mới nhất, không đổi khi có p
 
 Bản cũ 1.7.3 vẫn giữ để tham khảo: [zip](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-1.7.3.zip), [exe](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-Setup-1.7.3.exe).
 
-### Có gì mới ở 1.8.0
+### Có gì mới ở 1.8.1
+- Nút **Cập nhật** trong phần mềm: kiểm tra `version.json` trên kho này, tải bộ cài, kiểm tra SHA-256 rồi tự cài và mở lại.
+
+### Bản 1.8.0
 - Mẫu hợp đồng thi công NĐ 210/2026 dạng e-HSMT: trang bìa, mục lục, Phần 1 thông tin giao dịch, Phần 2 căn cứ, Phần 3 Điều kiện chung 27 điều, Phần 4 Điều kiện cụ thể.
 - Hỗ trợ nhà thầu liên danh: thành viên, tỷ lệ giá trị, tài khoản nhận tạm ứng, khung ký từng thành viên.
 - Chọn Ông/Bà cho người đại diện.
@@ -38,7 +41,7 @@ Bản cũ 1.7.3 vẫn giữ để tham khảo: [zip](https://github.com/tuyentvt
 
 ## Cài đặt
 
-1. Tải gói .zip, giải nén, bấm đúp **SoanHopDongXayDung-Setup-1.8.0.exe**, chọn **Yes**.
+1. Tải gói .zip, giải nén, bấm đúp **SoanHopDongXayDung-Setup-1.8.1.exe**, chọn **Yes**.
 2. Nếu Windows hiện *"Windows protected your PC"*: bấm **More info** → **Run anyway**. Cảnh báo xuất hiện vì phần mềm chưa có chữ ký số.
 3. Không cần quyền quản trị. Cài hàng loạt không hỏi: chạy tệp cài với tham số `/S`.
 
@@ -62,3 +65,6 @@ Yêu cầu: Windows 10/11, có Microsoft Edge (có sẵn) hoặc Google Chrome.
 Đi kèm pdf.js (Mozilla), tesseract.js-core và dữ liệu tessdata_best tiếng Việt, đều theo giấy phép Apache 2.0.
 
 © 2026 Vũ Xuân Tuyến
+
+### Phát hành bản mới (cho người bảo trì)
+Cập nhật đồng thời `SoanHopDongXayDung-Setup.exe` và `version.json` (version, sha256, size, notes). Nút Cập nhật trong phần mềm chỉ cài khi mã SHA-256 khớp.

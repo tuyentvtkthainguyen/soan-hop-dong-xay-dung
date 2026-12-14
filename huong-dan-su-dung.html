@@ -37,10 +37,10 @@ a{color:var(--ink)}
 </ol></nav>
 
 <h2 id="caidat">1. Cài đặt trên một hoặc nhiều máy</h2>
-<p>Toàn bộ phần mềm nằm trong một tệp <code>SoanHopDongXayDung-Setup-1.8.0.exe</code>: chương trình, logo, thư viện văn bản pháp luật và hướng dẫn này. Cài không cần quyền quản trị; mỗi tài khoản Windows có dữ liệu riêng. Phần mềm không thu thập hay gửi dữ liệu của người dùng đi đâu.</p>
+<p>Toàn bộ phần mềm nằm trong một tệp <code>SoanHopDongXayDung-Setup-1.8.1.exe</code>: chương trình, logo, thư viện văn bản pháp luật và hướng dẫn này. Cài không cần quyền quản trị; mỗi tài khoản Windows có dữ liệu riêng. Phần mềm không thu thập hay gửi dữ liệu của người dùng đi đâu.</p>
 <table><tr><th>Cách cài</th><th>Thao tác</th></tr>
 <tr><td>Một máy</td><td>Bấm đúp tệp cài đặt, chọn <b>Yes</b>.</td></tr>
-<tr><td>Nhiều máy, không hỏi</td><td>Chép tệp cài đặt sang từng máy rồi chạy trong Command Prompt:<pre>SoanHopDongXayDung-Setup-1.8.0.exe /S</pre></td></tr>
+<tr><td>Nhiều máy, không hỏi</td><td>Chép tệp cài đặt sang từng máy rồi chạy trong Command Prompt:<pre>SoanHopDongXayDung-Setup-1.8.1.exe /S</pre></td></tr>
 <tr><td>Không bật nhắc việc tự động</td><td>Thêm <code>/KHONGNHAC</code>, ví dụ <code>... /S /KHONGNHAC</code>.</td></tr>
 <tr><td>Nâng cấp</td><td>Chạy bản mới đè lên bản cũ. Hồ sơ đã lưu giữ nguyên.</td></tr></table>
 <p class="note">Windows SmartScreen có thể cảnh báo vì tệp chưa có chữ ký số: bấm <b>More info</b> → <b>Run anyway</b>.</p>
@@ -53,7 +53,11 @@ a{color:var(--ink)}
 <li>Bấm <b>Lưu hồ sơ</b>.</li>
 </ol>
 
-<h2 id="mau210">Mới ở bản 1.8.0: mẫu hợp đồng thi công NĐ 210/2026 dạng e-HSMT</h2>
+<h2 id="capnhat">Mới ở bản 1.8.1: nút Cập nhật</h2>
+<ul><li>Nút <b>Cập nhật</b> ở thanh trên cùng (bản cài trên máy). Bấm để kiểm tra bản mới trên GitHub; nếu có, phần mềm hiện nội dung thay đổi và nút <b>Tải và cài đặt</b>.</li>
+<li>Bấm <b>Tải và cài đặt</b>: phần mềm lưu hồ sơ đang mở, tải bộ cài, kiểm tra mã an toàn SHA-256, tự cài và mở lại sau khoảng 10 giây. Hồ sơ, cài đặt giữ nguyên.</li>
+<li>Chỉ kết nối mạng khi anh bấm nút; chỉ tải tệp từ kho GitHub của phần mềm, không gửi dữ liệu nào đi. Không có mạng thì phần mềm báo “không kết nối được”, mọi chức năng khác vẫn dùng bình thường.</li></ul>
+<h2 id="mau210">Bản 1.8.0: mẫu hợp đồng thi công NĐ 210/2026 dạng e-HSMT</h2>
 <ul><li>Tab <b>Loại HĐ</b> → <b>Mẫu hợp đồng</b>: chọn “Mẫu hợp đồng thi công NĐ 210/2026 dạng e-HSMT” (mặc định cho hồ sơ mới). Áp dụng cho hợp đồng thi công xây dựng công trình, nhà ở riêng lẻ, hoàn thiện nội thất.</li>
 <li>Bố cục giống hợp đồng mẫu Mương Đình 1: trang bìa (gói thầu, dự án, “Giữa … và …”), mục lục, danh mục chữ viết tắt; <b>Phần 1</b> thông tin giao dịch của hai bên; <b>Phần 2</b> căn cứ giao kết; <b>Phần 3</b> Điều kiện chung 27 điều; <b>Phần 4</b> Điều kiện cụ thể; chữ ký Chủ đầu tư và Nhà thầu thi công.</li>
 <li>Điều kiện chung lấy nguyên văn theo mẫu, tự thay tên dự án, tên nhà thầu, loại giá hợp đồng, thời gian bảo hành, mức phạt; đã sửa các lỗi trích dẫn trong mẫu (“Nghị định số 210/2016/NĐ-CP”, “210/NĐ-CP” → 210/2026/NĐ-CP).</li>
