@@ -16,7 +16,12 @@ Link dưới đây luôn trỏ tới bản mới nhất, không đổi khi có p
 
 Bản cũ 1.7.3 vẫn giữ để tham khảo: [zip](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-1.7.3.zip), [exe](https://github.com/tuyentvtkthainguyen/soan-hop-dong-xay-dung/raw/main/SoanHopDongXayDung-Setup-1.7.3.exe).
 
-### Có gì mới ở 1.8.1
+### Có gì mới ở 1.8.2
+- Mẫu hợp đồng chính thức theo **Quyết định số 1040/QĐ-BXD ngày 26/6/2026** (hiệu lực 01/7/2026), đủ 7 Phụ lục: lập báo cáo nghiên cứu khả thi, thiết kế, quản lý dự án, giám sát, khảo sát, thi công, EPC. Các mục [Ghi cụ thể…] có dữ liệu được điền tự động.
+- Tải văn bản pháp luật lên làm căn cứ (PDF kể cả bản scan, Word, ảnh, .txt): tự nhận số hiệu, ngày, cơ quan ban hành, tên văn bản và soạn câu căn cứ; đọc ngay trên máy, không gửi dữ liệu đi.
+- Bổ sung căn cứ NĐ 217/2026/NĐ-CP, NĐ 212/2026/NĐ-CP.
+
+### Bản 1.8.1
 - Nút **Cập nhật** trong phần mềm: kiểm tra `version.json` trên kho này, tải bộ cài, kiểm tra SHA-256 rồi tự cài và mở lại.
 
 ### Bản 1.8.0

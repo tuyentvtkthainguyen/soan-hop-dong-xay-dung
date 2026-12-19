@@ -1,14 +1,14 @@
 {
- "version": "1.8.1",
+ "version": "1.8.2",
  "file": "SoanHopDongXayDung-Setup.exe",
- "sha256": "93931e38e107dff9f549a024135c7d0ff5b8fe3bae2abc91b9a353706eca6abf",
- "size": 26457600,
- "date": "14/12/2026",
+ "sha256": "2aa472942133ff946986cafb9b64aaef0b8804fbe9dff3cfc66cc793c80cc4de",
+ "size": 27222528,
+ "date": "19/12/2026",
  "notes": [
-  "Nút Cập nhật: kiểm tra và tự cài bản mới từ GitHub, giữ nguyên hồ sơ.",
-  "Mẫu hợp đồng thi công NĐ 210/2026 dạng e-HSMT (4 phần, Điều kiện chung 27 điều, Điều kiện cụ thể).",
-  "Hỗ trợ nhà thầu liên danh; chọn Ông/Bà cho người đại diện.",
-  "Căn cứ ghi rõ cơ quan ban hành và nội dung; bảo đảm thực hiện hợp đồng theo hình thức lựa chọn nhà thầu.",
-  "Danh sách ngân hàng, chi nhánh; nút đổi Bên A ↔ Bên B."
+  "Mẫu hợp đồng chính thức theo Quyết định 1040/QĐ-BXD ngày 26/6/2026 (Phụ lục I–VII): lập BCNCKT, thiết kế, QLDA, giám sát, khảo sát, thi công, EPC; tự điền các mục [Ghi cụ thể…] có dữ liệu.",
+  "Thêm loại hợp đồng khảo sát, lập BCNCKT, quản lý dự án, EPC.",
+  "Tải văn bản pháp luật lên (PDF, scan, Word, ảnh) để làm căn cứ: tự nhận số hiệu, ngày, cơ quan ban hành, tên văn bản; lưu thư viện dùng cho mọi hồ sơ.",
+  "Bổ sung căn cứ NĐ 217/2026/NĐ-CP và NĐ 212/2026/NĐ-CP.",
+  "Nút Cập nhật: kiểm tra và tự cài bản mới từ GitHub, giữ nguyên hồ sơ."
  ]
 }
